@@ -78,7 +78,7 @@ docker inspect <container_name/container_id>
 # w razie błędów należy sprawdzić logi kontenerów
 ```
 
-Jak sprawdzić czy Worker działa poprawnie?
+# Jak sprawdzić czy Worker działa poprawnie?
 ```
 # należy podążać za instrukcjami z oficjalnej strony Scalarm'a 
 # https://docs.cyfronet.pl/pages/viewpage.action?pageId=16023704
@@ -105,7 +105,7 @@ with open('output.json', 'wb+') as f:
 # po poprawnym wykonaniu eksperymentu pasek postępu zmieni kolor na zielony
 ```
 
-Rzeczy, które nie zostały zrobione do końca: 
+# Rzeczy, które nie zostały zrobione do końca: 
 
 Data Explorer został zdockeryzowany, jednak nie działa poprawnie.
 Przyczyną jest problem z autoryzacją. 

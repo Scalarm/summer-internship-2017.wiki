@@ -61,7 +61,9 @@ docker exec scalarm-experiment-manager bash -c 'source /usr/local/rvm/scripts/rv
 # jesli tablica jest niepusta to trzeba usunac wszystkie wpisy, dla kazdego wpisu:
 ./scripts/deregister_service.sh experiment_supervisors <adres>
 # nastepnie dodajemy poprawne wpisy, np.
-./scripts/register_service.sh experiment_supervisors localhost:3002
+./scripts/register_service.sh experiment_supervisors <adres konktenera>:3002
+# aby pobrać adres kontenera należy wpisać komende 
+docker inspect <container_name/container_id>
 # zeby sprawdzic czy supervisor poprawnie jest zarejestrowany i dziala, stworzyc w GUI nowy eksperyment i zobaczyc czy w Experiment Type da sie wybrac Automatic (oprocz Manual)
 # jesli tego nie ma - spradzic logi experiment managera po wejsciu na ta strone, powinien byc jakis wpis z nazwa "Experiment Supervisors" czy cos takiego
 ```

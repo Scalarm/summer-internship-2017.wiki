@@ -76,18 +76,18 @@ Jak sprawdzić czy Worker działa poprawnie?
 # jest tak podany przykład symulowanego wyżarzania, który można uprościć, tak, by mógł się wykonać jak najszybciej(w celech testowych)
 # należy edytować następujące pliki
 # executor.py
-***
+# ----------------------------------
 #!/usr/bin/env python2.6
 print "Hello World"
-***
+# ----------------------------------
 # output_reader.py
-***
+# ----------------------------------
 #!/usr/bin/env python2.6
 import json, os
 results = { "status": "ok", "results": { "min_energy": "hello world" } }
 with open('output.json', 'wb+') as f:
     f.write(json.dumps(results))
-***
+# ----------------------------------
 # po uruchomieniu eksperymentu worker będzie chciał pobrać losowy eksperyment do wykonania, dlatego najlepiej wcześniej usunąć wszystkie poprzednie
 # zarówno niewykonane, jak i wykonane
 # Uwaga: warto dodać, że docker-compose.yml jest stworzony głównie do celów testowych działania zdockeryzowanej aplikacji

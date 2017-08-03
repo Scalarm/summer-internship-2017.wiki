@@ -1,4 +1,4 @@
-
+***
 ## Podsumowanie
 Przed praktykami zdockeryzowane były serwisy Scalarm-Mongo, Scalarm-Redis oraz Scalarm Experiment Manager.
 
@@ -101,3 +101,4 @@ Rzeczy, które nie zostały zrobione do końca
 Data Explorer został zdockeryzowany, jednak nie działa poprawnie.
 Przyczyną jest problem z autoryzacją. 
 
+***

@@ -42,12 +42,12 @@ source ./scripts/load_env.sh
 # sprawdzanie logów:
 docker logs -f scalarm-experiment-manager
 # Uwaga: w taki sam sposób można sprawdzać logi wszystkich kontenerów
-# docker logs -f <contener_name/contener_id>
+docker logs -f <container_name/container_id>
 # i czekac az zakonczy sie  generowanie assetow railsowych
 # nastepnie mozna przetestowac np.
 curl -k https://localhost:3000/status.json
 # żeby zobaczyć czy serwisy Experiment Managera, Supervisora oraz Data Explorera już są gotowe można uruchomić skrypt
-# ./scripts/check_status.sh
+./scripts/check_status.sh
 # dodawanie usera (by zalogowac się do Scalarma przez BasicAuth): 
 docker exec scalarm-experiment-manager bash -c 'source /usr/local/rvm/scripts/rvm && rails c'
 # i tam wykonac: u = ScalarmUser.new(login: 'scalarm'); u.password = 'scalarm'; u.save
@@ -65,5 +65,6 @@ docker exec scalarm-experiment-manager bash -c 'source /usr/local/rvm/scripts/rv
 # aby pobrać adres kontenera należy wpisać komende 
 docker inspect <container_name/container_id>
 # zeby sprawdzic czy supervisor poprawnie jest zarejestrowany i dziala, stworzyc w GUI nowy eksperyment i zobaczyc czy w Experiment Type da sie wybrac Automatic (oprocz Manual)
-# jesli tego nie ma - spradzic logi experiment managera po wejsciu na ta strone, powinien byc jakis wpis z nazwa "Experiment Supervisors" czy cos takiego
+# żeby zobaczyć, czy  czy data explorer jest zarejestrowany i dziala, nalezy sprawdzić w GUI i zobaczyć czy pod Analysis znajduje się Further analysis...
+# w razie błędów należy sprawdzić logi kontenerów
 ```

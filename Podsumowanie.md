@@ -14,6 +14,15 @@ Pliki konfiguracyjne poszczególnych modółów zawarte są w katalogu summer-in
 
 Uwaga: Obecnie wszystko jest na HTTPS!
 
+### Obrazy
+Experiment Manager: https://hub.docker.com/r/scalarm/scalarm_experiment_manager
+
+Experiment Supervisor: https://hub.docker.com/r/scalarm/scalarm_experiment_supervisor
+
+Data Explorer: https://hub.docker.com/r/scalarm/scalarm_data_explorer
+
+Simulation Manager: https://hub.docker.com/r/scalarm/scalarm-simulation-manager
+
 ### Komendy krok po kroku
 ```bash
 ## instalacja dockera i zaleznosci

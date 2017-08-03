@@ -15,7 +15,8 @@ Uwaga: by uruchomić supervisora to trzeba oprócz konfiguracji skopiować pliki
 Uwaga: Obecnie wszystko jest na HTTPS!
 
 ### Komendy krok po kroku
-`## instalacja dockera i zaleznosci
+```bash
+## instalacja dockera i zaleznosci
 sudo apt update
 sudo apt install -y language-pack-pl apt-transport-https ca-certificates curl software-properties-common
 curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
@@ -60,4 +61,5 @@ docker exec scalarm-experiment-manager bash -c 'source /usr/local/rvm/scripts/rv
 ./scripts/register_service.sh experiment_supervisors localhost:3002
 # zeby sprawdzic czy supervisor poprawnie jest zarejestrowany i dziala, stworzyc w GUI nowy eksperyment i zobaczyc czy w Experiment Type da sie wybrac Automatic (oprocz Manual)
 # jesli tego nie ma - spradzic logi experiment managera po wejsciu na ta strone, powinien byc jakis wpis z nazwa "Experiment Supervisors" czy cos takiego
-# oczywiscie majac zdockeryzowanego experiment managera, supervisor na localhoscie nam nie zadziala, bo jest na wirtualce a nie na dockerze, wiec trzeba poustawiac odpowiednie adresy`
+# oczywiscie majac zdockeryzowanego experiment managera, supervisor na localhoscie nam nie zadziala, bo jest na wirtualce a nie na dockerze, wiec trzeba poustawiac odpowiednie adresy
+```

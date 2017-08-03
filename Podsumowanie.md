@@ -10,7 +10,7 @@ Sposób uruchowienia docker-compose
 
 Praktycznie cała konfiguracja siedzi teraz w pliku summer-internship-2017/environment.env. Secretsy i inne pliki konfiguracyjne korzystają ze zmiennych środowiskowych tam zawartych. Tam też są podane porty.
 
-Uwaga: by uruchomić supervisora to trzeba oprócz konfiguracji skopiować pliki summer-internship-2017/config/certs/<server.key, server.crt> do katalogu config w supervisorze. Tak samo z data explorerem. To jest potrzebne do uruchomienia SSL. (zostało to zawarte w docker-compose.yml przy pomocy volume
+Pliki konfiguracyjne poszczególnych modółów zawarte są w katalogu summer-internship-2017/config i połączone są z kontenerami za pomocą volume'ów w docker-compose.yml.
 
 Uwaga: Obecnie wszystko jest na HTTPS!
 
@@ -25,12 +25,11 @@ sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubun
 sudo apt update
 sudo apt install -y docker-ce docker-compose
 
-## repo praktyki
+## pobranie repozytorium summer-internship-2017 
 git clone https://github.com/Scalarm/summer-internship-2017.git
 
-### RECZNIE!
-## zmiana MTU dla clouda cyfronetu - w pliku: systemd/system/multi-user.target.wants/docker.service
-## powinna byc linijka: ExecStart=/usr/bin/dockerd -H fd:// --mtu=1400
+## zmiana brancha na docker-compse
+git checkout docker-compose
 
 ## uruchamianie docker compose
 cd ~/summer-internship-2017
@@ -40,12 +39,16 @@ cd ~/summer-internship-2017
 # uruchamianie
 source ./scripts/load_env.sh
 ./scripts/start_env.sh
-# teraz mozna na przyklad sprawdzic logi:
+# sprawdzanie logów:
 docker logs -f scalarm-experiment-manager
+# Uwaga: w taki sam sposób można sprawdzać logi wszystkich kontenerów
+# docker logs -f <contener_name/contener_id>
 # i czekac az zakonczy sie  generowanie assetow railsowych
 # nastepnie mozna przetestowac np.
 curl -k https://localhost:3000/status.json
-# dodawanie usera: tak jak wczesniej pokazywalem, trzeba wejsc na dockera i wykonac odpowiedni skrypt, np.
+# żeby zobaczyć czy serwisy Experiment Managera, Supervisora oraz Data Explorera już są gotowe można uruchomić skrypt
+# ./scripts/check_status.sh
+# dodawanie usera (by zalogowac się do Scalarma przez BasicAuth): 
 docker exec scalarm-experiment-manager bash -c 'source /usr/local/rvm/scripts/rvm && rails c'
 # i tam wykonac: u = ScalarmUser.new(login: 'scalarm'); u.password = 'scalarm'; u.save
 # lub wejsc jakos inaczej do tej konsoli railsowej
@@ -61,5 +64,4 @@ docker exec scalarm-experiment-manager bash -c 'source /usr/local/rvm/scripts/rv
 ./scripts/register_service.sh experiment_supervisors localhost:3002
 # zeby sprawdzic czy supervisor poprawnie jest zarejestrowany i dziala, stworzyc w GUI nowy eksperyment i zobaczyc czy w Experiment Type da sie wybrac Automatic (oprocz Manual)
 # jesli tego nie ma - spradzic logi experiment managera po wejsciu na ta strone, powinien byc jakis wpis z nazwa "Experiment Supervisors" czy cos takiego
-# oczywiscie majac zdockeryzowanego experiment managera, supervisor na localhoscie nam nie zadziala, bo jest na wirtualce a nie na dockerze, wiec trzeba poustawiac odpowiednie adresy
 ```

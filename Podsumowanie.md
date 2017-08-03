@@ -10,7 +10,7 @@ Sposób uruchowienia docker-compose
 
 Praktycznie cała konfiguracja siedzi teraz w pliku summer-internship-2017/environment.env. Secretsy i inne pliki konfiguracyjne korzystają ze zmiennych środowiskowych tam zawartych. Tam też są podane porty.
 
-Pliki konfiguracyjne poszczególnych modółów zawarte są w katalogu summer-internship-2017/config i połączone są z kontenerami za pomocą volume'ów w docker-compose.yml.
+Pliki konfiguracyjne poszczególnych modułów zawarte są w katalogu summer-internship-2017/config i połączone są z kontenerami za pomocą volume'ów w docker-compose.yml.
 
 Uwaga: Obecnie wszystko jest na HTTPS!
 

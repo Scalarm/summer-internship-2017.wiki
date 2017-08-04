@@ -79,19 +79,17 @@ docker inspect <container_name/container_id>
 ```
 
 ### Jak sprawdzić czy Worker działa poprawnie?
-```
-# należy podążać za instrukcjami z oficjalnej strony Scalarm'a 
-# [dokumantacja](https://docs.cyfronet.pl/pages/viewpage.action?pageId=16023704)
-# jest tak podany przykład symulowanego wyżarzania, który można uprościć, tak, by mógł się wykonać jak najszybciej(w celech testowych)
-# należy edytować następujące pliki
+należy podążać za instrukcjami z oficjalnej strony Scalarm'a 
+[dokumantacja](https://docs.cyfronet.pl/pages/viewpage.action?pageId=16023704)
+jest tak podany przykład symulowanego wyżarzania, który można uprościć, tak, by mógł się wykonać jak najszybciej(w celech testowych)
+należy edytować następujące pliki
+po uruchomieniu eksperymentu worker będzie chciał pobrać losowy eksperyment do wykonania, dlatego najlepiej wcześniej usunąć wszystkie poprzednie
+zarówno niewykonane, jak i wykonane
+Uwaga: warto dodać, że docker-compose.yml jest stworzony głównie do celów testowych działania zdockeryzowanej aplikacji
+dlatego dla przykładu został stworzony 1 worker
 
-# po uruchomieniu eksperymentu worker będzie chciał pobrać losowy eksperyment do wykonania, dlatego najlepiej wcześniej usunąć wszystkie poprzednie
-# zarówno niewykonane, jak i wykonane
-# Uwaga: warto dodać, że docker-compose.yml jest stworzony głównie do celów testowych działania zdockeryzowanej aplikacji
-# dlatego dla przykładu został stworzony 1 worker
-#
-# po poprawnym wykonaniu eksperymentu pasek postępu zmieni kolor na zielony
-```
+po poprawnym wykonaniu eksperymentu pasek postępu zmieni kolor na zielony
+
 
 ### Rzeczy, które nie zostały zrobione do końca: 
 

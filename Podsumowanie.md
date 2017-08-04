@@ -21,6 +21,11 @@ Data Explorer: https://hub.docker.com/r/scalarm/scalarm_data_explorer
 
 Simulation Manager: https://hub.docker.com/r/scalarm/scalarm-simulation-manager
 
+
+### Architektura
+![systems_architecture](https://raw.githubusercontent.com/Scalarm/summer-internship-2017/architecture/scalarm.png)
+
+
 ### Komendy krok po kroku
 ```bash
 ## instalacja dockera i zaleznosci

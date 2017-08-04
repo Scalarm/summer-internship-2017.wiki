@@ -99,6 +99,7 @@ Jeśli tak się nie stanie, należy wejść do kontenera Workera
 ```
 docker exec -it <container_name> bash
 ```
+lub zobaczyć logi kontenera:
 ```
 docker logs -f <container_name>
 ```

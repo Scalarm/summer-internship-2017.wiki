@@ -1,2 +1,2 @@
-# Uruchomienie Scalarma na klastrze kubernetesowym
+# Uruchomienie Scalarma na klastrze Kubernetesa
 

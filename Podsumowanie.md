@@ -126,7 +126,7 @@ Uwaga: standardowo w config.json Workera zaznaczone jest, by Worker pobierał do
 
   * make_user.rb - Tworzy użytkownika w systemie scalarm (login: scalarm, hasło: scalarm)
 
-  * load_env.sh - Wczytuje zmienne środowiskowe z pliku environment.env
+  * load_env.sh - Wczytuje zmienne środowiskowe z pliku environment.env. Należy uruchamiać komendą "source ./scripts/load_env.sh"
 
   * start_env.sh - Uruchamia wszystkie usługi scalarma przez docker compose'a
 

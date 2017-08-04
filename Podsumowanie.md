@@ -26,7 +26,7 @@ Simulation Manager: https://hub.docker.com/r/scalarm/scalarm-simulation-manager
 ![systems_architecture](https://raw.githubusercontent.com/Scalarm/summer-internship-2017/architecture/scalarm.png)
 
 
-### Komendy krok po kroku
+### Instalacja docker-compose
 ```bash
 ## instalacja dockera i zaleznosci
 sudo apt update
@@ -36,7 +36,10 @@ sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubun
 210374:0; stable"
 sudo apt update
 sudo apt install -y docker-ce docker-compose
+```
 
+### Uruchamianie systemu
+```
 ## pobranie repozytorium summer-internship-2017 
 git clone https://github.com/Scalarm/summer-internship-2017.git
 

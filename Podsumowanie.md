@@ -80,7 +80,7 @@ docker exec scalarm-experiment-manager bash -c 'source /usr/local/rvm/scripts/rv
 # aby pobrać adres kontenera należy wpisać komende 
 docker inspect <container_name/container_id>
 # zeby sprawdzic czy supervisor poprawnie jest zarejestrowany i dziala, stworzyc w GUI nowy eksperyment i zobaczyc czy w Experiment Type da sie wybrac Automatic (oprocz Manual)
-# żeby zobaczyć, czy  czy data explorer jest zarejestrowany i dziala, nalezy sprawdzić w GUI i zobaczyć czy pod Analysis znajduje się Further analysis...
+# żeby zobaczyć, czy  czy data explorer jest zarejestrowany i dziala, nalezy sprawdzić w GUI i zobaczyć czy pod Analysis znajduje się Further analysis... (obecnie nie działa, opisane poniżej)
 # w razie błędów należy sprawdzić logi kontenerów
 ```
 ### Jak stworzyć eksperyment testowy?

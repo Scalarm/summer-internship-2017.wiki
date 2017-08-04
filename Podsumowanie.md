@@ -4,13 +4,14 @@ Przed praktykami zdockeryzowane były serwisy Scalarm-Mongo, Scalarm-Redis oraz 
 W ramach praktyk zostały zdockeryzowane Experiment Supervisor, Data Explorer oraz Simulation Manager(worker).
 Przygotowany został także docker-compose, który łączy wszystkie usługi. Dzięki niemu można sprawdzić czy przygotowane obrazy działają poprawnie.
 
+W obecnej instalacji usługi Experiment Supervisor oraz Data Explorer nie działają poprawnie, więcej informacji o tym w Dalsze Prace.
 ## Sposób uruchomienia docker-compose
 
 ### Konfiguracja
 
 Pliki konfiguracyjne poszczególnych modułów zawarte są w katalogu summer-internship-2017/config i połączone są z kontenerami za pomocą volume'ów w docker-compose.yml. Znaczna część konfiguracji opiera się na zmiennych środowiskowych umieszczonych w pliku environment.env.
 
-Uwaga: W obecnej instalacji wszystkie usługi scalarma mają skonfigurowaną pumę, tak aby wystawiała HTTPS (bez proxy ngnix).
+Uwaga: Wszystkie usługi scalarma mają skonfigurowaną pumę, tak aby wystawiała HTTPS (bez proxy ngnix).
 
 ### Obrazy
 Experiment Manager: https://hub.docker.com/r/scalarm/scalarm_experiment_manager
@@ -112,7 +113,7 @@ Uwaga: standardowo w config.json Workera zaznaczone jest, by Worker pobierał do
 
 * docker-compose.yml - Plik konfiguracyjny docker compose'a, przez który uruchamiane są skonteneryzowane usługi systemu scalarm
 
-* Dockerfiles - Katalog zawierający pliki Dockerfile wszystkich modułów, zawierające instrukcje potrzebne Dockerowi do automatycznego budowania obrazów.
+* Dockerfiles - Katalog zawierający pliki Dockerfile wszystkich modułów, zawierające instrukcje potrzebne Dockerowi do automatycznego budowania obrazów. Katalog ten zawiera wyniki pracy praktyk wakacyjnych 2017. Aktualne pliki Dockerfile znajdują się pod adresami: [Experiment Supervisor](https://github.com/Scalarm/scalarm_experiment_supervisor/blob/master/Dockerfile) [Data Explorer](https://github.com/Scalarm/scalarm_data_explorer/blob/master/Dockerfile) [Simulation Manager](https://github.com/Scalarm/scalarm_simulation_manager_go/blob/master/Dockerfile)
 
 * config/*/config - Katalogi zawierające pliki konfiguracyjne modułów (puma.rb, secret.yml)
 
@@ -142,6 +143,6 @@ Uwaga: standardowo w config.json Workera zaznaczone jest, by Worker pobierał do
 
 ## Dalsze prace
 
-W obecnej formie fragmenty interfejsu graficznego, dostarczane przez dodatkowe usługi działające na różnych domenach, są pobierane za pomocą AJAX-a. Ponieważ przeglądarki zabraniają przesyłania ciastek AJAX-em między domenami, Data Explorer nie jest w stanie poprawnie zadziałać. 
+W obecnej formie fragmenty interfejsu graficznego, dostarczane przez dodatkowe usługi działające na różnych domenach, są pobierane za pomocą AJAX-a. Ponieważ przeglądarki zabraniają przesyłania ciastek AJAX-em między domenami, Data Explorer i Experiment Supervisor nie są w stanie poprawnie zadziałać. 
 
 Rozwiązaniem tego problemu może być spięcie wszystkich tych rozproszonych usług serwerem Ngnix. Przykładową konfigurację Ngnix'a można znaleźć [tutaj](https://github.com/Scalarm/scalarm).

@@ -39,7 +39,7 @@ sudo apt install -y docker-ce docker-compose
 ```
 
 ### Uruchamianie systemu
-```
+```bash
 ## pobranie repozytorium summer-internship-2017 
 git clone https://github.com/Scalarm/summer-internship-2017.git
 

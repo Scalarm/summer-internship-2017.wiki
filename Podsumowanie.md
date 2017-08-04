@@ -4,7 +4,7 @@ Przed praktykami zdockeryzowane były serwisy Scalarm-Mongo, Scalarm-Redis oraz 
 W ramach praktyk zostały zdockeryzowane Experiment Supervisor, Data Explorer oraz Simulation Manager(worker).
 Przygotowany został także docker-compose, który łączy wszystkie usługi. Dzięki niemu można sprawdzić czy przygotowane obrazy działają poprawnie.
 
-## Sposób uruchowienia docker-compose
+## Sposób uruchomienia docker-compose
 
 ### Konfiguracja
 

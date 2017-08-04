@@ -10,7 +10,7 @@ Przygotowany został także docker-compose, który łączy wszystkie usługi. Dz
 
 Pliki konfiguracyjne poszczególnych modułów zawarte są w katalogu summer-internship-2017/config i połączone są z kontenerami za pomocą volume'ów w docker-compose.yml. Znaczna część konfiguracji opiera się na zmiennych środowiskowych umieszczonych w pliku environment.env.
 
-Uwaga: Obecnie wszystko jest na HTTPS!
+Uwaga: W obecnej instalacji wszystkie usługi scalarma mają skonfigurowaną pumę, tak aby wystawiała HTTPS (bez proxy ngnix).
 
 ### Obrazy
 Experiment Manager: https://hub.docker.com/r/scalarm/scalarm_experiment_manager

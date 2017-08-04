@@ -92,35 +92,35 @@ po poprawnym wykonaniu eksperymentu pasek postępu zmieni kolor na zielony
 
 ## Zawartość repozytorium [summer-internship-2017](https://github.com/Scalarm/summer-internship-2017)
 
-* environment.env Zawiera zmienne środowiskowe, z których korzystają pliki konfiguracyjne modułów (puma.rb, secret.yml)
+* environment.env - Zawiera zmienne środowiskowe, z których korzystają pliki konfiguracyjne modułów (puma.rb, secret.yml)
 
-* docker-compose.yml Plik konfiguracyjny docker compose'a, przez który uruchamiane są skonteneryzowane usługi systemu scalarm
+* docker-compose.yml - Plik konfiguracyjny docker compose'a, przez który uruchamiane są skonteneryzowane usługi systemu scalarm
 
-* Dockerfiles Katalog zawierający pliki Dockerfile wszystkich modułów, zawierające instrukcje potrzebne Dockerowi do automatycznego budowania obrazów.
+* Dockerfiles - Katalog zawierający pliki Dockerfile wszystkich modułów, zawierające instrukcje potrzebne Dockerowi do automatycznego budowania obrazów.
 
-* config/*/config Katalogi zawierające pliki konfiguracyjne modułów (puma.rb, secret.yml)
+* config/*/config - Katalogi zawierające pliki konfiguracyjne modułów (puma.rb, secret.yml)
 
-* config/certs Katalog zawierający certyfikaty pozwalające na korzystanie z protokołu https
+* config/certs - Katalog zawierający certyfikaty pozwalające na korzystanie z protokołu https
 
 * Skrypty w katalogu scripts (skrypty powinny być uruchamiane z katalogu summer-internship-2017):
 
-  * check_status.sh Służy do sprawdzenia, czy usługi scalarma działają / zostały prawidłowo podłączone
+  * check_status.sh - Służy do sprawdzenia, czy usługi scalarma działają / zostały prawidłowo podłączone
 
-  * clean_dockers.sh Wyłącza działające w tym momencie kontenery i czyści volumes
+  * clean_dockers.sh - Wyłącza działające w tym momencie kontenery i czyści volumes
 
-  * make_user.rb Tworzy użytkownika w systemie scalarm (login: scalarm, hasło: scalarm)
+  * make_user.rb - Tworzy użytkownika w systemie scalarm (login: scalarm, hasło: scalarm)
 
-  * load_env.sh Wczytuje zmienne środowiskowe z pliku environment.env
+  * load_env.sh - Wczytuje zmienne środowiskowe z pliku environment.env
 
-  * start_env.sh Uruchamia wszystkie usługi scalarma przez docker compose'a
+  * start_env.sh - Uruchamia wszystkie usługi scalarma przez docker compose'a
 
   * Skrypty dotyczące Information Service:
 
-    * list_services.sh [USŁUGA] Za pomocą Informatnion Service wypisuje adresy podłączomych usług
+    * list_services.sh [USŁUGA] - Za pomocą Informatnion Service wypisuje adresy podłączomych usług
 
-    * register_service.sh [USŁUGA] [ADRES] Rejestruje adres usługi
+    * register_service.sh [USŁUGA] [ADRES] - Rejestruje adres usługi
 
-    * deregister_service.sh [USŁUGA] [ADRES] Usuwa adres usługi
+    * deregister_service.sh [USŁUGA] [ADRES] - Usuwa adres usługi
 
 
 Data Explorer został zdockeryzowany, jednak nie działa poprawnie.

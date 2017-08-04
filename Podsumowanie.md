@@ -88,6 +88,7 @@ Należy podążać za instrukcjami z oficjalnej strony Scalarm'a [dokumentacja](
 Jest tam podany przykład symulowanego wyżarzania. Na potrzeby testów uprościliśmy ten przykład. 
 Zamiast archiwum podanego w powyższym tutorialu należy użyć [Simulation Files](https://github.com/Scalarm/summer-internship-2017/tree/example_simulation/example_simulation). Znajdują się tutaj zmodyfikowane i jedynie niezbędne pliki, z tego też powodu nie trzeba podawać żadnych parametrów podczas tworzenia eksperymentu.
 Po uruchomieniu eksperymentu Worker będzie pobierał losowy eksperyment do wykonania, dlatego najlepiej wcześniej usunąć wszystkie poprzednie (zarówno niewykonane, jak i wykonane).
+
 Uwaga: docker-compose.yml jest stworzony głównie do celów testowych działania zdockeryzowanej aplikacji dlatego dla przykładu został stworzony jeden worker.
 
 

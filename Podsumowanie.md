@@ -84,7 +84,7 @@ docker inspect <container_name/container_id>
 # w razie błędów należy sprawdzić logi kontenerów
 ```
 ### Jak stworzyć eksperyment testowy?
-Należy podążać za instrukcjami z oficjalnej strony Scalarm'a [dokumantacja](https://docs.cyfronet.pl/pages/viewpage.action?pageId=16023704).
+Należy podążać za instrukcjami z oficjalnej strony Scalarm'a [dokumentacja](https://docs.cyfronet.pl/pages/viewpage.action?pageId=16023704).
 Jest tam podany przykład symulowanego wyżarzania. Na potrzeby testów uprościliśmy ten przykład. 
 Zamiast archiwum podanego w powyższym tutorialu należy użyć [Simulation Files](https://github.com/Scalarm/summer-internship-2017/tree/example_simulation/example_simulation). Znajdują się tutaj zmodyfikowane i jedynie niezbędne pliki, z tego też powodu nie trzeba podawać żadnych parametrów podczas tworzenia eksperymentu.
 Po uruchomieniu eksperymentu Worker będzie pobierał losowy eksperyment do wykonania, dlatego najlepiej wcześniej usunąć wszystkie poprzednie (zarówno niewykonane, jak i wykonane).

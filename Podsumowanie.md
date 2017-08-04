@@ -28,6 +28,9 @@ Simulation Manager: https://hub.docker.com/r/scalarm/scalarm-simulation-manager
 
 
 ### Instalacja docker-compose
+
+Instalacja przeznaczona jest dla Ubuntu 16.
+
 ```bash
 ## instalacja dockera i zaleznosci
 sudo apt update

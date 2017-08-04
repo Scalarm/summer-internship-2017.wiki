@@ -20,7 +20,7 @@ Experiment Supervisor: https://hub.docker.com/r/scalarm/scalarm_experiment_super
 
 Data Explorer: https://hub.docker.com/r/scalarm/scalarm_data_explorer
 
-Simulation Manager: https://hub.docker.com/r/scalarm/scalarm-simulation-manager
+Simulation Manager: https://hub.docker.com/r/scalarm/scalarm_simulation_manager
 
 
 ### Architektura
@@ -146,6 +146,12 @@ Uwaga: standardowo w config.json Workera zaznaczone jest, by Worker pobierał do
 
 ## Dalsze prace
 
+### Usługi
+
 W obecnej formie fragmenty interfejsu graficznego, dostarczane przez dodatkowe usługi działające na różnych domenach, są pobierane za pomocą AJAX-a. Ponieważ przeglądarki zabraniają przesyłania ciastek AJAX-em między domenami, Data Explorer i Experiment Supervisor nie są w stanie poprawnie zadziałać. 
 
 Rozwiązaniem tego problemu może być spięcie wszystkich tych rozproszonych usług serwerem Ngnix. Przykładową konfigurację Ngnix'a można znaleźć [tutaj](https://github.com/Scalarm/scalarm).
+
+### Kontenery
+
+Obecnie kontenery są budowane na czystych obrazach centos:7, przez co przy każdym automatycznym budowaniu, przy zmianie głównego repozytorium przez Travisa, wszystkie zależności ściągane są od nowa. Należy stworzyć bazowe obrazy zawierające wszystkie potrzebne zależności i to na nich budować nowe wersje scalarma.

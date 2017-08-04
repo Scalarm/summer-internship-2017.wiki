@@ -133,7 +133,8 @@ Uwaga: standardowo w config.json Workera zaznaczone jest, by Worker pobierał do
 
     * deregister_service.sh [USŁUGA] [ADRES] - Usuwa adres usługi
 
+## Dalsze prace
 
-Data Explorer został zdockeryzowany, jednak nie działa poprawnie.
-Przyczyną jest problem z autoryzacją. 
+W obecnej formie fragmenty interfejsu graficznego, dostarczane przez dodatkowe usługi działające na różnych domenach, są pobierane za pomocą AJAX-a. Ponieważ przeglądarki zabraniają przesyłania ciastek AJAX-em między domenami, Data Explorer nie jest w stanie poprawnie zadziałać. 
 
+Rozwiązaniem tego problemu może być spięcie wszystkich tych rozproszonych usług serwerem Ngnix. Przykładową konfigurację Ngnix'a można znaleźć [tutaj](https://github.com/Scalarm/scalarm).

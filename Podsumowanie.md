@@ -91,6 +91,7 @@ dlatego dla przykładu został stworzony 1 worker
 po poprawnym wykonaniu eksperymentu pasek postępu zmieni kolor na zielony
 
 
+
 ### Rzeczy, które nie zostały zrobione do końca: 
 
 Data Explorer został zdockeryzowany, jednak nie działa poprawnie.

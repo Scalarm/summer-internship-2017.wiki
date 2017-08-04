@@ -93,9 +93,9 @@ Uwaga: docker-compose.yml jest stworzony głównie do celów testowych działani
 Po uruchomieniu docker-compose oraz stworzeniu eksperymentu testowego Worker powinien pobrać eksperyment do wykonania oraz wchodzące w jego skład poszczególne symulacje (w przypadku testowym jest jedna symulacja).
 Po poprawnym wykonaniu eksperymentu pasek postępu zmieni kolor na zielony.
 Jeśli tak się nie stanie, należy wejść do kontenera Workera 
-'''
+```
 docker logs -f <container_name>
-'''
+```
 Uwaga: standardowo w config.json Workera zaznaczone jest, by Worker pobierał dowolny eksperyment, można to zmienić (np. w GUI jest opcja pobrania m. in. tego pliku - opcja Download Simulation Manager
 
 

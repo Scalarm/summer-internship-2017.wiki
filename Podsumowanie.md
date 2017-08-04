@@ -97,6 +97,9 @@ Po uruchomieniu docker-compose oraz stworzeniu eksperymentu testowego Worker pow
 Po poprawnym wykonaniu eksperymentu pasek postępu zmieni kolor na zielony.
 Jeśli tak się nie stanie, należy wejść do kontenera Workera 
 ```
+docker exec -it <container_name> bash
+```
+```
 docker logs -f <container_name>
 ```
 Uwaga: standardowo w config.json Workera zaznaczone jest, by Worker pobierał dowolny eksperyment, można to zmienić (np. w GUI jest opcja pobrania m. in. tego pliku - opcja Download Simulation Manager)

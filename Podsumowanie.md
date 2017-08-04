@@ -81,12 +81,11 @@ docker inspect <container_name/container_id>
 # w razie błędów należy sprawdzić logi kontenerów
 ```
 ### Jak stworzyć eksperyment testowy?
-Należy podążać za instrukcjami z oficjalnej strony Scalarm'a 
-[dokumantacja](https://docs.cyfronet.pl/pages/viewpage.action?pageId=16023704)
-jest tak podany przykład symulowanego wyżarzania. Na potrzeby testów uprościliśmy ten przykład. 
+Należy podążać za instrukcjami z oficjalnej strony Scalarm'a [dokumantacja](https://docs.cyfronet.pl/pages/viewpage.action?pageId=16023704).
+Jest tam podany przykład symulowanego wyżarzania. Na potrzeby testów uprościliśmy ten przykład. 
 Zamiast archiwum podanego w powyższym tutorialu należy użyć [Simulation Files](https://github.com/Scalarm/summer-internship-2017/tree/example_simulation/example_simulation). Znajdują się tutaj zmodyfikowane i jedynie niezbędne pliki, z tego też powodu nie trzeba podawać żadnych parametrów podczas tworzenia eksperymentu.
-Po uruchomieniu eksperymentu worker będzie chciał pobrać losowy eksperyment do wykonania, dlatego najlepiej wcześniej usunąć wszystkie poprzednie (zarówno niewykonane, jak i wykonane).
-Uwaga: docker-compose.yml jest stworzony głównie do celów testowych działania zdockeryzowanej aplikacji dlatego dla przykładu został stworzony 1 worker.
+Po uruchomieniu eksperymentu Worker będzie pobierał losowy eksperyment do wykonania, dlatego najlepiej wcześniej usunąć wszystkie poprzednie (zarówno niewykonane, jak i wykonane).
+Uwaga: docker-compose.yml jest stworzony głównie do celów testowych działania zdockeryzowanej aplikacji dlatego dla przykładu został stworzony jeden worker.
 
 
 ### Jak sprawdzić czy Worker działa poprawnie?
@@ -96,7 +95,7 @@ Jeśli tak się nie stanie, należy wejść do kontenera Workera
 ```
 docker logs -f <container_name>
 ```
-Uwaga: standardowo w config.json Workera zaznaczone jest, by Worker pobierał dowolny eksperyment, można to zmienić (np. w GUI jest opcja pobrania m. in. tego pliku - opcja Download Simulation Manager
+Uwaga: standardowo w config.json Workera zaznaczone jest, by Worker pobierał dowolny eksperyment, można to zmienić (np. w GUI jest opcja pobrania m. in. tego pliku - opcja Download Simulation Manager)
 
 
 ## Zawartość repozytorium [summer-internship-2017](https://github.com/Scalarm/summer-internship-2017)

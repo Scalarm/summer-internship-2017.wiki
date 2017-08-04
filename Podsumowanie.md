@@ -137,6 +137,7 @@ Uwaga: standardowo w config.json Workera zaznaczone jest, by Worker pobierał do
     * register_service.sh [USŁUGA] [ADRES] - Rejestruje adres usługi
 
     * deregister_service.sh [USŁUGA] [ADRES] - Usuwa adres usługi
+
       Gdzie USŁUGA to np. "experiment_supervisors", "data_explorers"
 
 ## Dalsze prace
